@@ -1,0 +1,215 @@
+# Personal Wiki Subjects Configuration
+# Add your subjects here - each will become a separate markdown file
+
+subjects:
+  - name: Linux
+    description: Linux operating system administration and commands
+    topics:
+      - name: File System
+        description: Understanding the Linux directory structure
+      - name: Common Commands
+        description: Essential command-line utilities
+      - name: Package Management
+        description: apt, yum, dnf, and package managers
+      - name: Shell Scripting
+        description: Bash scripting and automation
+      - name: Networking
+        description: Network configuration and troubleshooting
+      - name: Security
+        description: Permissions, SELinux, and hardening
+    content: |
+      Linux is a powerful open-source operating system kernel that powers servers, desktops, and embedded systems worldwide.
+      
+      ## Getting Started
+      
+      Essential commands every Linux user should know:
+      
+      ```bash
+      # File operations
+      ls -la           # List files with details
+      cd /path/to/dir  # Change directory
+      pwd              # Print working directory
+      
+      # File manipulation
+      cp source dest   # Copy files
+      mv source dest   # Move/rename files
+      rm file          # Remove files
+      
+      # System information
+      uname -a         # System information
+      df -h            # Disk usage
+      top              # Process monitor
+      ```
+
+  - name: Windows
+    description: Windows system administration and PowerShell
+    topics:
+      - PowerShell Basics
+      - Active Directory
+      - Group Policy
+      - Registry Management
+      - Windows Services
+      - Event Viewer
+    content: |
+      Windows is Microsoft's flagship operating system for desktops and servers.
+      
+      ## PowerShell Quick Reference
+      
+      ```powershell
+      # Get system information
+      Get-ComputerInfo
+      
+      # List running services
+      Get-Service | Where-Object {$_.Status -eq "Running"}
+      
+      # Check installed programs
+      Get-WmiObject -Class Win32_Product | Select-Object Name, Version
+      ```
+
+  - name: Nginx
+    description: High-performance web server and reverse proxy
+    topics:
+      - Installation
+      - Configuration Syntax
+      - Virtual Hosts
+      - Reverse Proxy
+      - SSL/TLS Setup
+      - Load Balancing
+      - Performance Tuning
+    content: |
+      Nginx is a high-performance web server and reverse proxy known for its stability and low resource consumption.
+      
+      ## Basic Configuration
+      
+      ```nginx
+      server {
+          listen 80;
+          server_name example.com;
+          root /var/www/html;
+          
+          location / {
+              try_files $uri $uri/ =404;
+          }
+          
+          location /api {
+              proxy_pass http://localhost:3000;
+              proxy_set_header Host $host;
+              proxy_set_header X-Real-IP $remote_addr;
+          }
+      }
+      ```
+
+  - name: Docker
+    description: Containerization platform for application deployment
+    topics:
+      - name: Docker Basics
+        description: Images, containers, and basic commands
+      - name: Dockerfile
+        description: Creating custom images
+      - name: Docker Compose
+        description: Multi-container applications
+      - name: Networking
+        description: Container networking and communication
+      - name: Volumes
+        description: Data persistence and management
+      - name: Best Practices
+        description: Security and optimization
+    content: |
+      Docker enables developers to package applications into containers for consistent deployment across environments.
+      
+      ## Essential Commands
+      
+      ```bash
+      # Container management
+      docker run -d -p 80:80 nginx
+      docker ps
+      docker stop <container-id>
+      docker logs <container-id>
+      
+      # Image management
+      docker build -t myapp:latest .
+      docker images
+      docker pull nginx:alpine
+      
+      # Docker Compose
+      docker-compose up -d
+      docker-compose down
+      docker-compose logs -f
+      ```
+
+  - name: Git
+    description: Distributed version control system
+    topics:
+      - Basic Commands
+      - Branching and Merging
+      - Remote Repositories
+      - Git Workflow
+      - Conflict Resolution
+      - Advanced Features
+    content: |
+      Git is the most popular distributed version control system for tracking code changes.
+      
+      ## Common Workflow
+      
+      ```bash
+      # Initialize and clone
+      git init
+      git clone https://github.com/user/repo.git
+      
+      # Basic operations
+      git status
+      git add .
+      git commit -m "Your message"
+      git push origin main
+      
+      # Branching
+      git branch feature-branch
+      git checkout feature-branch
+      git checkout -b new-branch
+      
+      # Merging
+      git merge feature-branch
+      git rebase main
+      ```
+
+  - name: Kubernetes
+    description: Container orchestration platform
+    topics:
+      - Architecture
+      - Pods and Deployments
+      - Services and Networking
+      - ConfigMaps and Secrets
+      - Helm Charts
+      - Monitoring and Logging
+    content: |
+      Kubernetes (K8s) automates deployment, scaling, and management of containerized applications.
+
+  - name: Python
+    description: High-level programming language
+    topics:
+      - Syntax Basics
+      - Data Structures
+      - Object-Oriented Programming
+      - Popular Libraries
+      - Virtual Environments
+      - Best Practices
+
+  - name: JavaScript
+    description: Programming language for web development
+    topics:
+      - ES6+ Features
+      - Async/Await
+      - DOM Manipulation
+      - Node.js
+      - React and Frameworks
+      - Testing
+
+  - name: Database Systems
+    description: SQL and NoSQL database management
+    topics:
+      - PostgreSQL
+      - MySQL
+      - MongoDB
+      - Redis
+      - Query Optimization
+      - Backup and Recovery

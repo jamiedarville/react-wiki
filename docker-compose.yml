@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  wiki:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: personal-wiki
+    ports:
+      - "3000:80"
+    volumes:
+      # Mount markdown files for live updates (optional - requires rebuild if changed)
+      - ./wiki.md:/usr/share/nginx/html/wiki.md:ro
+      - ./subjects:/usr/share/nginx/html/subjects:ro
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - wiki-network
+
+networks:
+  wiki-network:
+    driver: bridge

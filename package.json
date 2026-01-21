@@ -1,0 +1,19 @@
+{
+    "name": "personal-wiki-generator",
+    "version": "1.0.0",
+    "description": "Generate markdown wiki files from YAML configuration",
+    "main": "wiki-generator.js",
+    "scripts": {
+        "generate": "node wiki-generator.js"
+    },
+    "keywords": [
+        "wiki",
+        "markdown",
+        "generator"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "js-yaml": "^4.1.0"
+    }
+}
