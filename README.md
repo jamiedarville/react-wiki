@@ -1,3 +1,11 @@
+# Why did I make this
+If you are anything like me, you've tried every possible method of storing all your notes, from Confluence or other SaaS hosted Wikis, to self hosting something.
+But you always end up with a bunch of open text files in your working environment to quickly make and refer to notes.
+
+I decided I just want to work on markdown files locally as that tends to be my go-to method of taking notes and they can just end up on GitHub in a private repo and that's my Wiki.
+
+Ended up making a small React based app that can locally load a website for those who prefer not to host their notes on GitHub and want a local website to host their Wiki.
+
 # Personal Wiki System
 
 A powerful personal wiki system that generates Markdown documentation from a YAML configuration file and serves it through a beautiful React web application with Docker deployment.
